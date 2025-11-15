@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Do'kon</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Internet Do'kon</h1>
+
+<div class="grid">
+    {% for p in products %}
+    <div class="card">
+        <img src="{{ p.img }}">
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.price }} $</p>
+        <a href="/product/{{ p.id }}">Ko‘rish</a>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ product.name }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<a href="/">⬅ Orqaga</a>
+
+<div class="card big">
+    <img src="{{ product.img }}">
+    <h2>{{ product.name }}</h2>
+    <p>{{ product.desc }}</p>
+    <h3>Narxi: {{ product.price }} $</h3>
+</div>
+
+</body>
+</html>
